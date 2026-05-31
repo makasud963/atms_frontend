@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional custom css */
+body {
+  margin: 0;
+}
+
+/* button, [type='button'], [type='reset'], [type='submit'] {
+    -webkit-appearance: button;
+    background-color: rgb(205, 35, 64);
+    background-image: none;
+} */
+
+.btn {
+  @apply px-4 py-2 rounded text-white;
+  background: var(--primary);
+}
+
+.btn:hover {
+  opacity: 0.9;
+}

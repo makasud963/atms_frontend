@@ -1,0 +1,13 @@
+@import "./variables.css";
+
+
+
+/* Reusable Button */
+.btn {
+  @apply px-4 py-2 rounded text-white;
+  background: var(--primary);
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
